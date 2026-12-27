@@ -10,3 +10,9 @@ Students learn what AI is, how to use it safely and creatively, and how to build
 - Website: https://sites.google.com/view/starterzai/home
 - Email: starterzai.india@gmail.com
 - MSME/Udyam: UDYAM-TS-02-0402129
+
+## Ask Starterz AI
+
+Tap the chat button at the bottom-right of this page.
+
+<script src="https://cdn.jotfor.ms/agent/embedjs/01a2b6ab0ce8700088bb7d2ea846fb97305a/embed.js"></script>
